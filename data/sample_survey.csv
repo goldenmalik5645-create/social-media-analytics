@@ -1,0 +1,301 @@
+respondent_id,age_group,daily_hours,sleep_hours,stress_score,primary_purpose
+1,Teens,4.33,7.33,6.8,Entertainment
+2,Teens,4.33,7.33,6.8,Entertainment
+3,Teens,4.33,7.33,6.8,Entertainment
+4,Teens,4.33,7.33,6.8,Entertainment
+5,Teens,4.33,7.33,6.8,Entertainment
+6,Teens,4.33,7.33,6.8,Entertainment
+7,Teens,4.33,7.33,6.8,Entertainment
+8,Teens,4.33,7.33,6.8,Entertainment
+9,Teens,4.33,7.33,6.8,Entertainment
+10,Teens,4.33,7.33,6.8,Entertainment
+11,Teens,4.33,7.33,6.8,Entertainment
+12,Teens,4.33,7.33,6.8,Entertainment
+13,Teens,4.33,7.33,6.8,Entertainment
+14,Teens,4.33,7.33,6.8,Entertainment
+15,Teens,4.33,7.33,6.8,Entertainment
+16,Teens,4.33,7.33,6.8,Entertainment
+17,Teens,4.33,7.33,6.8,Entertainment
+18,Teens,4.33,7.33,6.8,Entertainment
+19,Teens,4.33,7.33,6.8,Entertainment
+20,Teens,4.33,7.33,6.8,Entertainment
+21,Teens,4.33,7.33,6.8,Entertainment
+22,Teens,4.33,7.33,6.8,Entertainment
+23,Teens,4.33,7.33,6.8,Entertainment
+24,Teens,4.33,7.33,6.8,Entertainment
+25,Teens,4.33,7.33,6.8,Entertainment
+26,Teens,4.33,7.33,6.8,Entertainment
+27,Teens,4.33,7.33,6.8,Entertainment
+28,Teens,4.33,7.33,6.8,Entertainment
+29,Teens,4.33,7.33,6.8,Entertainment
+30,Teens,4.33,7.33,6.8,Entertainment
+31,Teens,4.33,7.33,6.8,Entertainment
+32,Teens,4.33,7.33,6.8,Entertainment
+33,Teens,4.33,7.33,6.8,Entertainment
+34,Teens,4.33,7.33,6.8,Entertainment
+35,Teens,4.33,7.33,6.8,Entertainment
+36,Teens,4.33,7.33,6.8,Entertainment
+37,Teens,4.33,7.33,6.8,Entertainment
+38,Teens,4.33,7.33,6.8,Entertainment
+39,Teens,4.33,7.33,6.8,Entertainment
+40,Teens,4.33,7.33,6.8,Entertainment
+41,Teens,4.33,7.33,6.8,Entertainment
+42,Teens,4.33,7.33,6.8,Entertainment
+43,Teens,4.33,7.33,6.8,Entertainment
+44,Teens,4.33,7.33,6.8,Communication
+45,Teens,4.33,7.33,6.8,Communication
+46,Teens,4.33,7.33,6.8,Communication
+47,Teens,4.33,7.33,6.8,Communication
+48,Teens,4.33,7.33,6.8,Communication
+49,Teens,4.33,7.33,6.8,Communication
+50,Teens,4.33,7.33,6.8,Communication
+51,Teens,4.33,7.33,6.8,Communication
+52,Teens,4.33,7.33,6.8,Communication
+53,Teens,4.33,7.33,6.8,Communication
+54,Teens,4.33,7.33,6.8,Communication
+55,Teens,4.33,7.33,6.8,Communication
+56,Teens,4.33,7.33,6.8,Communication
+57,Teens,4.33,7.33,6.8,Communication
+58,Teens,4.33,7.33,6.8,Communication
+59,Teens,4.33,7.33,6.8,Communication
+60,Teens,4.33,7.33,6.8,Communication
+61,Teens,4.33,7.33,6.8,Communication
+62,Teens,4.33,7.33,6.8,Communication
+63,Teens,4.33,7.33,6.8,Communication
+64,Teens,4.33,7.33,6.8,Communication
+65,Teens,4.33,7.33,6.8,Communication
+66,Teens,4.33,7.33,6.8,Communication
+67,Teens,4.33,7.33,6.8,Learning
+68,Teens,4.33,7.33,6.8,Learning
+69,Teens,4.33,7.33,6.8,Learning
+70,Teens,4.33,7.33,6.8,Learning
+71,Teens,4.33,7.33,6.8,Learning
+72,Teens,4.33,7.33,6.8,Learning
+73,Teens,4.33,7.33,6.8,Learning
+74,Teens,4.33,7.33,6.8,Learning
+75,Teens,4.33,7.33,6.8,Learning
+76,Teens,4.33,7.33,6.8,Learning
+77,Teens,4.33,7.33,6.8,Learning
+78,Teens,4.33,7.33,6.8,Learning
+79,Teens,4.33,7.33,6.8,Learning
+80,Teens,4.33,7.33,6.8,Learning
+81,Teens,4.33,7.33,6.8,News
+82,Teens,4.33,7.33,6.8,News
+83,Teens,4.33,7.33,6.8,News
+84,Teens,4.33,7.33,6.8,News
+85,Teens,4.33,7.33,6.8,News
+86,Teens,4.33,7.33,6.8,News
+87,Teens,4.33,7.33,6.8,News
+88,Teens,4.33,7.33,6.8,Work
+89,Teens,4.33,7.33,6.8,Work
+90,Teens,4.33,7.33,6.8,Work
+91,Young adults,3.04,7.84,5.9,Entertainment
+92,Young adults,3.04,7.84,5.9,Entertainment
+93,Young adults,3.04,7.84,5.9,Entertainment
+94,Young adults,3.04,7.84,5.9,Entertainment
+95,Young adults,3.04,7.84,5.9,Entertainment
+96,Young adults,3.04,7.84,5.9,Entertainment
+97,Young adults,3.04,7.84,5.9,Entertainment
+98,Young adults,3.04,7.84,5.9,Entertainment
+99,Young adults,3.04,7.84,5.9,Entertainment
+100,Young adults,3.04,7.84,5.9,Entertainment
+101,Young adults,3.04,7.84,5.9,Entertainment
+102,Young adults,3.04,7.84,5.9,Entertainment
+103,Young adults,3.04,7.84,5.9,Entertainment
+104,Young adults,3.04,7.84,5.9,Entertainment
+105,Young adults,3.04,7.84,5.9,Entertainment
+106,Young adults,3.04,7.84,5.9,Entertainment
+107,Young adults,3.04,7.84,5.9,Entertainment
+108,Young adults,3.04,7.84,5.9,Entertainment
+109,Young adults,3.04,7.84,5.9,Entertainment
+110,Young adults,3.04,7.84,5.9,Entertainment
+111,Young adults,3.04,7.84,5.9,Entertainment
+112,Young adults,3.04,7.84,5.9,Entertainment
+113,Young adults,3.04,7.84,5.9,Entertainment
+114,Young adults,3.04,7.84,5.9,Entertainment
+115,Young adults,3.04,7.84,5.9,Entertainment
+116,Young adults,3.04,7.84,5.9,Entertainment
+117,Young adults,3.04,7.84,5.9,Entertainment
+118,Young adults,3.04,7.84,5.9,Entertainment
+119,Young adults,3.04,7.84,5.9,Entertainment
+120,Young adults,3.04,7.84,5.9,Entertainment
+121,Young adults,3.04,7.84,5.9,Entertainment
+122,Young adults,3.04,7.84,5.9,Entertainment
+123,Young adults,3.04,7.84,5.9,Entertainment
+124,Young adults,3.04,7.84,5.9,Entertainment
+125,Young adults,3.04,7.84,5.9,Entertainment
+126,Young adults,3.04,7.84,5.9,Entertainment
+127,Young adults,3.04,7.84,5.9,Entertainment
+128,Young adults,3.04,7.84,5.9,Communication
+129,Young adults,3.04,7.84,5.9,Communication
+130,Young adults,3.04,7.84,5.9,Communication
+131,Young adults,3.04,7.84,5.9,Communication
+132,Young adults,3.04,7.84,5.9,Communication
+133,Young adults,3.04,7.84,5.9,Communication
+134,Young adults,3.04,7.84,5.9,Communication
+135,Young adults,3.04,7.84,5.9,Communication
+136,Young adults,3.04,7.84,5.9,Communication
+137,Young adults,3.04,7.84,5.9,Communication
+138,Young adults,3.04,7.84,5.9,Communication
+139,Young adults,3.04,7.84,5.9,Communication
+140,Young adults,3.04,7.84,5.9,Communication
+141,Young adults,3.04,7.84,5.9,Communication
+142,Young adults,3.04,7.84,5.9,Communication
+143,Young adults,3.04,7.84,5.9,Communication
+144,Young adults,3.04,7.84,5.9,Communication
+145,Young adults,3.04,7.84,5.9,Communication
+146,Young adults,3.04,7.84,5.9,Communication
+147,Young adults,3.04,7.84,5.9,Communication
+148,Young adults,3.04,7.84,5.9,Communication
+149,Young adults,3.04,7.84,5.9,Communication
+150,Young adults,3.04,7.84,5.9,Communication
+151,Young adults,3.04,7.84,5.9,Communication
+152,Young adults,3.04,7.84,5.9,Communication
+153,Young adults,3.04,7.84,5.9,Communication
+154,Young adults,3.04,7.84,5.9,Communication
+155,Young adults,3.04,7.84,5.9,Communication
+156,Young adults,3.04,7.84,5.9,Communication
+157,Young adults,3.04,7.84,5.9,Communication
+158,Young adults,3.04,7.84,5.9,Learning
+159,Young adults,3.04,7.84,5.9,Learning
+160,Young adults,3.04,7.84,5.9,Learning
+161,Young adults,3.04,7.84,5.9,Learning
+162,Young adults,3.04,7.84,5.9,Learning
+163,Young adults,3.04,7.84,5.9,Learning
+164,Young adults,3.04,7.84,5.9,Learning
+165,Young adults,3.04,7.84,5.9,Learning
+166,Young adults,3.04,7.84,5.9,Learning
+167,Young adults,3.04,7.84,5.9,Learning
+168,Young adults,3.04,7.84,5.9,Learning
+169,Young adults,3.04,7.84,5.9,Learning
+170,Young adults,3.04,7.84,5.9,Learning
+171,Young adults,3.04,7.84,5.9,Learning
+172,Young adults,3.04,7.84,5.9,Learning
+173,Young adults,3.04,7.84,5.9,Learning
+174,Young adults,3.04,7.84,5.9,Learning
+175,Young adults,3.04,7.84,5.9,Learning
+176,Young adults,3.04,7.84,5.9,Learning
+177,Young adults,3.04,7.84,5.9,Learning
+178,Young adults,3.04,7.84,5.9,Learning
+179,Young adults,3.04,7.84,5.9,Learning
+180,Young adults,3.04,7.84,5.9,Learning
+181,Young adults,3.04,7.84,5.9,News
+182,Young adults,3.04,7.84,5.9,News
+183,Young adults,3.04,7.84,5.9,News
+184,Young adults,3.04,7.84,5.9,News
+185,Young adults,3.04,7.84,5.9,News
+186,Young adults,3.04,7.84,5.9,News
+187,Young adults,3.04,7.84,5.9,News
+188,Young adults,3.04,7.84,5.9,News
+189,Young adults,3.04,7.84,5.9,News
+190,Young adults,3.04,7.84,5.9,News
+191,Young adults,3.04,7.84,5.9,News
+192,Young adults,3.04,7.84,5.9,News
+193,Young adults,3.04,7.84,5.9,News
+194,Young adults,3.04,7.84,5.9,News
+195,Young adults,3.04,7.84,5.9,Work
+196,Young adults,3.04,7.84,5.9,Work
+197,Young adults,3.04,7.84,5.9,Work
+198,Young adults,3.04,7.84,5.9,Work
+199,Young adults,3.04,7.84,5.9,Work
+200,Young adults,3.04,7.84,5.9,Work
+201,Young adults,3.04,7.84,5.9,Work
+202,Young adults,3.04,7.84,5.9,Work
+203,Young adults,3.04,7.84,5.9,Work
+204,Young adults,3.04,7.84,5.9,Work
+205,Young adults,3.04,7.84,5.9,Work
+206,Young adults,3.04,7.84,5.9,Work
+207,Young adults,3.04,7.84,5.9,Work
+208,Young adults,3.04,7.84,5.9,Work
+209,Young adults,3.04,7.84,5.9,Work
+210,Young adults,3.04,7.84,5.9,Work
+211,Older adults,1.62,8.30,4.7,Entertainment
+212,Older adults,1.62,8.30,4.7,Entertainment
+213,Older adults,1.62,8.30,4.7,Entertainment
+214,Older adults,1.62,8.30,4.7,Entertainment
+215,Older adults,1.62,8.30,4.7,Entertainment
+216,Older adults,1.62,8.30,4.7,Entertainment
+217,Older adults,1.62,8.30,4.7,Entertainment
+218,Older adults,1.62,8.30,4.7,Entertainment
+219,Older adults,1.62,8.30,4.7,Entertainment
+220,Older adults,1.62,8.30,4.7,Entertainment
+221,Older adults,1.62,8.30,4.7,Entertainment
+222,Older adults,1.62,8.30,4.7,Entertainment
+223,Older adults,1.62,8.30,4.7,Entertainment
+224,Older adults,1.62,8.30,4.7,Entertainment
+225,Older adults,1.62,8.30,4.7,Entertainment
+226,Older adults,1.62,8.30,4.7,Entertainment
+227,Older adults,1.62,8.30,4.7,Entertainment
+228,Older adults,1.62,8.30,4.7,Entertainment
+229,Older adults,1.62,8.30,4.7,Entertainment
+230,Older adults,1.62,8.30,4.7,Entertainment
+231,Older adults,1.62,8.30,4.7,Entertainment
+232,Older adults,1.62,8.30,4.7,Entertainment
+233,Older adults,1.62,8.30,4.7,Entertainment
+234,Older adults,1.62,8.30,4.7,Entertainment
+235,Older adults,1.62,8.30,4.7,Entertainment
+236,Older adults,1.62,8.30,4.7,Entertainment
+237,Older adults,1.62,8.30,4.7,Entertainment
+238,Older adults,1.62,8.30,4.7,Entertainment
+239,Older adults,1.62,8.30,4.7,Entertainment
+240,Older adults,1.62,8.30,4.7,Entertainment
+241,Older adults,1.62,8.30,4.7,Entertainment
+242,Older adults,1.62,8.30,4.7,Communication
+243,Older adults,1.62,8.30,4.7,Communication
+244,Older adults,1.62,8.30,4.7,Communication
+245,Older adults,1.62,8.30,4.7,Communication
+246,Older adults,1.62,8.30,4.7,Communication
+247,Older adults,1.62,8.30,4.7,Communication
+248,Older adults,1.62,8.30,4.7,Communication
+249,Older adults,1.62,8.30,4.7,Communication
+250,Older adults,1.62,8.30,4.7,Communication
+251,Older adults,1.62,8.30,4.7,Communication
+252,Older adults,1.62,8.30,4.7,Communication
+253,Older adults,1.62,8.30,4.7,Communication
+254,Older adults,1.62,8.30,4.7,Communication
+255,Older adults,1.62,8.30,4.7,Communication
+256,Older adults,1.62,8.30,4.7,Communication
+257,Older adults,1.62,8.30,4.7,Communication
+258,Older adults,1.62,8.30,4.7,Communication
+259,Older adults,1.62,8.30,4.7,Communication
+260,Older adults,1.62,8.30,4.7,Communication
+261,Older adults,1.62,8.30,4.7,Communication
+262,Older adults,1.62,8.30,4.7,Communication
+263,Older adults,1.62,8.30,4.7,Communication
+264,Older adults,1.62,8.30,4.7,Communication
+265,Older adults,1.62,8.30,4.7,Communication
+266,Older adults,1.62,8.30,4.7,Communication
+267,Older adults,1.62,8.30,4.7,Communication
+268,Older adults,1.62,8.30,4.7,Communication
+269,Older adults,1.62,8.30,4.7,Communication
+270,Older adults,1.62,8.30,4.7,Learning
+271,Older adults,1.62,8.30,4.7,Learning
+272,Older adults,1.62,8.30,4.7,Learning
+273,Older adults,1.62,8.30,4.7,Learning
+274,Older adults,1.62,8.30,4.7,Learning
+275,Older adults,1.62,8.30,4.7,Learning
+276,Older adults,1.62,8.30,4.7,Learning
+277,Older adults,1.62,8.30,4.7,Learning
+278,Older adults,1.62,8.30,4.7,Learning
+279,Older adults,1.62,8.30,4.7,Learning
+280,Older adults,1.62,8.30,4.7,Learning
+281,Older adults,1.62,8.30,4.7,Learning
+282,Older adults,1.62,8.30,4.7,Learning
+283,Older adults,1.62,8.30,4.7,Learning
+284,Older adults,1.62,8.30,4.7,Learning
+285,Older adults,1.62,8.30,4.7,Learning
+286,Older adults,1.62,8.30,4.7,Learning
+287,Older adults,1.62,8.30,4.7,Learning
+288,Older adults,1.62,8.30,4.7,News
+289,Older adults,1.62,8.30,4.7,News
+290,Older adults,1.62,8.30,4.7,News
+291,Older adults,1.62,8.30,4.7,News
+292,Older adults,1.62,8.30,4.7,News
+293,Older adults,1.62,8.30,4.7,News
+294,Older adults,1.62,8.30,4.7,News
+295,Older adults,1.62,8.30,4.7,News
+296,Older adults,1.62,8.30,4.7,News
+297,Older adults,1.62,8.30,4.7,News
+298,Older adults,1.62,8.30,4.7,Work
+299,Older adults,1.62,8.30,4.7,Work
+300,Older adults,1.62,8.30,4.7,Work
